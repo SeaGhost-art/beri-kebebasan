@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beri Kebebasan</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="start">
+
+<h1>Kebebasan</h1>
+
+<p>
+Tekan tombol untuk memberi kebebasan
+</p>
+
+<button onclick="bebaskan()">
+Beri Kebebasan
+</button>
+
+</div>
+
+<div id="scene">
+
+<div class="sun"></div>
+
+<div class="birds">
+<div class="bird">🕊️</div>
+<div class="bird">🕊️</div>
+<div class="bird">🕊️</div>
+<div class="bird">🕊️</div>
+<div class="bird">🕊️</div>
+</div>
+
+<div class="ocean"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
